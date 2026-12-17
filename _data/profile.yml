@@ -5,16 +5,29 @@ role: Research Intern
 organization: Dexforce
 team: Fundamental Research
 degree: PhD in Computer Science and Engineering, CUHK
-email: chengkunli96@foxmail.com
+email: chengkunli96@gmail.com
 gscholar: sY3iWqsAAAAJ
 github: chengkunli96
 linkedin: chengkunli96
 cv_link: assets/docs/resume_chengkun.pdf
 portrait_url: assets/images/photos/portrait_ckli2.jpg
-description: Chengkun Li studies 3D vision and embodied AI, from editable 3D scenes to robot learning and manipulation.
-short_bio: |
-  <p>I study <strong>3D vision</strong> and <strong>embodied AI</strong>. At Dexforce, I train vision-language models to turn images and instructions into robot actions.</p>
-  <p>I earned my PhD at <a href="https://www.cuhk.edu.hk/english/index.html">CUHK</a> with <a href="https://www.cse.cuhk.edu.hk/~qdou/">Prof. Qi Dou</a> as my supervisor and <a href="https://scholar.google.com.hk/citations?user=R-eVNT4AAAAJ&amp;hl=en">Prof. Jason Ying-Kuen Chan</a> as my co-supervisor. I studied how to <a href="https://chengkunli96.github.io/PuzzleGS/">edit 3D scenes</a> and use geometry to guide <a href="https://doi.org/10.1126/scirobotics.aea2092">robot manipulation</a>.</p>
+description: Chengkun Li studies 3D Vision (3DV) and Physical AI, with a focus on 3D reconstruction, scene editing, and robot manipulation.
+short_bio: >-
+  I received my Ph.D. in Computer Science and Engineering from
+  <a href="https://www.cuhk.edu.hk/english/index.html">The Chinese University of Hong Kong</a>,
+  where I was supervised by <a href="https://www.cse.cuhk.edu.hk/~qdou/">Prof. Qi Dou</a>
+  and co-supervised by <a href="https://scholar.google.com.hk/citations?user=R-eVNT4AAAAJ&amp;hl=en">Prof. Jason Ying-Kuen Chan</a>.
+  I earned my M.Sc. in Computer Graphics, Vision and Imaging from
+  <a href="https://www.ucl.ac.uk/">University College London</a> and my B.Eng. in Automation and Electrical Engineering from
+  <a href="https://ev.buaa.edu.cn/">Beihang University</a>.
+research: >-
+  My research spans <strong>3D Vision (3DV)</strong> and <strong>Physical AI</strong>.
+  I develop methods for
+  <a href="https://med-air.github.io/GSR2/">3D reconstruction</a> and
+  <a href="https://chengkunli96.github.io/PuzzleGS/">scene editing</a>.
+  I explore how to extend
+  <a href="https://doi.org/10.1126/scirobotics.aea2092">vision-language models (VLMs)</a>
+  to the physical world.
 
 experience:
   - name: Dexforce

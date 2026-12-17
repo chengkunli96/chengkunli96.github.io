@@ -161,8 +161,16 @@ main section + section { margin-top: 30px; }
 :root[data-theme="light"] .panel { border-radius: 10px; }
 h2 + .panel { margin-top: 14px; }
 .split { display: flex; justify-content: space-between; align-items: baseline; gap: 5px 15px; flex-wrap: wrap; }
-.intro { display: grid; grid-template-columns: 1.26fr 1fr; gap: 22px; align-items: center; }
-.intro p + p { margin-top: .8rem; }
+#about { container-type: inline-size; }
+.intro { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem 22px; align-items: center; }
+.intro > p { grid-column: 1 / -1; }
+.intro p { text-wrap: pretty; }
+.intro p + p { margin-top: 1rem; }
+.intro a[href^="mailto:"] { overflow-wrap: anywhere; }
+@container (width < 580px) {
+  .intro { grid-template-columns: 1fr; }
+  .intro .schematic { max-width: 340px; justify-self: center; }
+}
 .schematic { width: 100%; height: auto; display: block; fill: none; stroke: currentColor; stroke-linejoin: round; stroke-linecap: round; color: var(--link); }
 .schematic text { stroke: none; fill: currentColor; font: 500 12px var(--mono); }
 .schematic .guide { opacity: .28; stroke-dasharray: 3 5; }
@@ -172,6 +180,7 @@ h2 + .panel { margin-top: 14px; }
 .schematic .pulse { stroke-dasharray: .1 110; stroke-width: 5; }
 .trajectory-dot { pointer-events: none; opacity: 0; }
 .intro a, .news a { font-weight: 530; }
+.intro strong { white-space: nowrap; }
 .news, .timeline, .honors { font-size: .94rem; }
 .news-item, .honors li { display: flex; align-items: baseline; gap: 22px; }
 .news-item time { min-width: 5ch; }
@@ -318,8 +327,6 @@ html:has(dialog[open]) { overflow: hidden; }
   .news-item { display:block; }
   .news-item + .news-item { margin-top: 14px; }
   .news-item time { font-size: .78rem; }
-  .intro { grid-template-columns: 1fr; gap: 12px; }
-  .intro .schematic { max-width: 340px; justify-self: center; }
   .paper { flex-direction: column; align-items: stretch; gap: 15px; }
   .paper > .preview, .paper > .comparison { width: 100%; }
   .preview { aspect-ratio: 2/1; }

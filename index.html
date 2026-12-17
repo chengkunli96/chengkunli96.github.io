@@ -3,10 +3,15 @@ layout: default
 home: true
 ---
 {% assign settings = site.data.display.homepage %}
+{% assign person = site.data.profile %}
 <section id="about">
   <h2>About Me</h2>
   <div class="panel intro">
-    <div>{{ site.data.profile.short_bio }}</div>
+    <p>{{ person.short_bio }}</p>
+    <div>
+      <p>{{ person.research }}</p>
+      <p>If you’d like to discuss my research or explore a collaboration, feel free to email me at <a href="mailto:{{ person.email | encode_email }}">{{ person.email | escape }}</a>.</p>
+    </div>
     {% include figures/perception.html %}
   </div>
 </section>
