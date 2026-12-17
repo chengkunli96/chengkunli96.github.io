@@ -1,0 +1,58 @@
+<svg class="schematic" viewBox="0 0 344 196" aria-hidden="true">
+  <defs>
+    <pattern id="samples" patternUnits="userSpaceOnUse" width="14" height="14">
+      <g class="solid">
+        <circle cx="2" cy="2" r="1.6"/><circle cx="9" cy="2" r="1.2" opacity=".7"/>
+        <circle cx="2" cy="9" r="1.1" opacity=".7"/><circle cx="9" cy="9" r="1.5"/>
+      </g>
+    </pattern>
+    <linearGradient id="rays">
+      <stop stop-color="currentColor" stop-opacity="0"/>
+      <stop offset=".5" stop-color="currentColor" stop-opacity=".45"/>
+      <stop offset="1" stop-color="currentColor"/>
+    </linearGradient>
+    <path id="reach" pathLength="100" d="M79 89C137 16 154 26 194 61S232 91 278 112"/>
+    <path id="observe" pathLength="100" d="M13 126C93 126 124 55 174 99S241 147 278 112"/>
+  </defs>
+  <g class="guide">
+    <path d="M5 88H339M79 12V160M171 19V155M278 7V157"/>
+    <ellipse cx="79" cy="88" rx="71" ry="61" transform="rotate(-32 79 88)"/>
+    <ellipse cx="278" cy="137" rx="59" ry="16"/>
+  </g>
+  <g stroke="url(#rays)" stroke-width="1.35">
+    <path d="M2 97Q54 11 118 73T222 119T278 112M1 58C89 51 100 161 177 111S224 76 278 112" opacity=".54"/>
+    <path d="M3 113C93 177 116 75 175 80S233 103 278 112M0 81C68 8 108 75 153 115S226 153 278 112" opacity=".74"/>
+    <use href="#observe"/>
+    <use href="#reach"/>
+  </g>
+  <!-- Three sampled faces in isometric projection. -->
+  <g fill="url(#samples)" stroke="none">
+    <rect width="49" height="49" transform="matrix(1 .53 -1 .53 79 35)"/>
+    <rect width="49" height="56" transform="matrix(1 .53 0 1 30 61)" opacity=".62"/>
+    <rect width="49" height="56" transform="matrix(1 -.53 0 1 79 87)" class="accent"/>
+  </g>
+  <path d="M30 61L79 35L128 61V117L79 143L30 117ZM30 61L79 87L128 61M79 87V143" opacity=".38"/>
+  <g class="solid">
+    <circle cx="30" cy="61" r="2.2"/><circle cx="79" cy="143" r="2"/><circle cx="128" cy="61" r="2"/>
+    <circle cx="150" cy="39" r="2.4"/><circle cx="197" cy="117" r="2.1"/><circle cx="227" cy="85" r="2"/>
+  </g>
+  <g class="accent" stroke-width="1.35">
+    <path d="M226 137L278 117L330 137L278 157Z" opacity=".36"/>
+    <path class="surface" d="M258 106L278 96L298 106V129L278 139L258 129Z"/>
+    <path d="M258 106L278 116L298 106M278 116V139"/>
+    <path class="solid" opacity=".19" d="M278 116L298 106V129L278 139Z"/>
+  </g>
+  <!-- Parallel-jaw gripper and target. -->
+  <g stroke-width="1.6" class="surface">
+    <path d="M266 15V34H290V15M262 20H294V26H262Z"/>
+    <path d="M257 34H299L305 40V57H251V40Z"/>
+    <path d="M254 57H268V67L251 82V109H243V78L254 64ZM302 57H288V67L305 82V109H313V78L302 64Z"/>
+    <path d="M251 93H254V106H251M305 93H302V106H305M270 46H286"/>
+    <circle cx="261" cy="46" r="2"/><circle cx="295" cy="46" r="2"/>
+  </g>
+  <use href="#reach" class="pulse accent"/>
+  <use href="#observe" class="pulse"/>
+  <text x="10" y="185">3D perception</text>
+  <path d="M120 181H227L221 177M227 181L221 185" opacity=".42"/>
+  <text x="336" y="185" text-anchor="end" class="accent">robot action</text>
+</svg>

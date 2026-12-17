@@ -1,8 +1,7 @@
 pages:
-- name: Home
-  url: ./
-- name: Publications
-  url: publications
-- name: CV
-  url: ./assets/docs/resume_chengkun.pdf
-  target: _blank
+  - name: about
+  - name: news
+  - name: papers
+  - name: experience
+  - name: education
+  - name: honors

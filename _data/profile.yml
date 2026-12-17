@@ -1,74 +1,58 @@
-primary_name: 'Chengkun LI'
-secondary_name: ""
-navbar_name: "> Chengkun's Home Page"
-
-positions:
-  - '<span class="no-break"><img src="assets/images/badges/cuhk-logo.png" alt="Macao Polytechnic University" class="inline-badge"/></span> Ph.D. student, the Chinese University of Hong Kong'
-
-email: "chengkunli96@gmial.com"
+primary_name: Chengkun Li
+secondary_name: 李承坤
+handle: chengkun
+role: Research Intern
+organization: Dexforce
+team: Fundamental Research
+degree: PhD in Computer Science and Engineering, CUHK
+email: chengkunli96@foxmail.com
 gscholar: sY3iWqsAAAAJ
 github: chengkunli96
 linkedin: chengkunli96
-# orcid: 0000-0000-0000-0000
-
-short_bio: >-
-
-  I am Chengkun L, I am the final-year Ph.D. candidate at <a href="https://www.cuhk.edu.hk/english/index.html">the Chinese University of Hong Kong (CUHK)</a> and work under the supervision 
-  of Prof. <a href="https://www.cse.cuhk.edu.hk/~qdou/">Qi Dou</a> 
-  and Prof. <a href="https://www.med.cuhk.edu.hk/staff/dr-chan-ying-kuen-jason">Jason Ying-Kuen Chan</a>. 
-  My research bridges 3D Computer Vision and Surgical Robotics, focusing on reconstruction, neural rendering, and generative AI for surgical area.
-  <br><br>
-  Prior to my Ph.D., I obtained my M.Sc. in Computer Graphics, Vision and Imaging 
-  with Distinction from <a href="https://www.ucl.ac.uk/">University College London (UCL)</a> 
-  and my B.Eng. from <a href="https://is.buaa.edu.cn/en/">Beihang University (BUAA)</a>.
-
-
-show_portrait: true
+cv_link: assets/docs/resume_chengkun.pdf
 portrait_url: assets/images/photos/portrait_ckli2.jpg
-portrait_caption: >-
-  我是李承坤，欢迎访问我的主页~
+description: Chengkun Li studies 3D vision and embodied AI, from editable 3D scenes to robot learning and manipulation.
+short_bio: |
+  <p>I study <strong>3D vision</strong> and <strong>embodied AI</strong>. At Dexforce, I train vision-language models to turn images and instructions into robot actions.</p>
+  <p>I earned my PhD at <a href="https://www.cuhk.edu.hk/english/index.html">CUHK</a> with <a href="https://www.cse.cuhk.edu.hk/~qdou/">Prof. Qi Dou</a> as my supervisor and <a href="https://scholar.google.com.hk/citations?user=R-eVNT4AAAAJ&amp;hl=en">Prof. Jason Ying-Kuen Chan</a> as my co-supervisor. I studied how to <a href="https://chengkunli96.github.io/PuzzleGS/">edit 3D scenes</a> and use geometry to guide <a href="https://doi.org/10.1126/scirobotics.aea2092">robot manipulation</a>.</p>
+
+experience:
+  - name: Dexforce
+    logo: assets/images/badges/dexforce.png
+    position: Research Intern · Fundamental Research
+    date: Oct 2026 – Present
+    summary: Build training infrastructure and mix vision-language examples with robot trajectories to train models that predict robot actions.
+  - name: YInwang
+    logo: assets/images/badges/yinwang.png
+    position: Research Intern · Spatial Intelligence, ADS
+    date: Jun – Oct 2026
+    summary: Built a pipeline that pairs humanoid motion with multi-view video, aligning text instructions, joint trajectories and camera viewpoints.
+  - name: RoboScience
+    logo: assets/images/badges/roboscience.jpg
+    position: Research Intern · World Models
+    date: Feb – Jun 2026
+    summary: Developed a world model that jointly predicts 3D point motion and future video for robot manipulation.
 
 education:
-- name: The Chinese University of Hong Kong
-  logo: assets/images/badges/cuhk-logo.png
-  position: Ph.D. in Computer Science and Engineering
-  date: Sep. 2022 - Now
-- name: University College London
-  logo: assets/images/badges/ucl-logo.png
-  position: M.S. in Computer Graphics, Vision and Imaging
-  date: Sep. 2020 - Jul. 2021
-- name: Beihang University
-  logo: assets/images/badges/buaa-logo.png
-  position: B.Eng. in Industrial Engineering & Statistics
-  date: Sep. 2014 - Jul. 2019
-  
-# experience:
-# - name: The Chinese University of Hong Kong
-#   logo: assets/images/badges/cuhk-logo.png
-#   position: Reaserch Assistant
-#   date: Dec. 2021 - Jun. 2022
-# - name: Beihang University
-#   logo: assets/images/badges/buaa-logo.png
-#   position: Reaserch Assistant
-#   date: Jun. 2019 - Dec. 2019
-
-# teaching:
-# - name: ENGG1003 TA
+  - name: The Chinese University of Hong Kong
+    logo: assets/images/badges/cuhk-logo.png
+    position: PhD in Computer Science and Engineering
+    date: Aug 2022 – Oct 2026
+  - name: University College London
+    logo: assets/images/badges/ucl-logo.png
+    position: MSc in Computer Graphics, Vision and Imaging · Distinction
+    date: Sep 2020 – Oct 2021
+  - name: Beihang University
+    logo: assets/images/badges/buaa-logo.png
+    position: BEng in Automation and Electrical Engineering
+    date: Sep 2014 – Jul 2019
 
 awards:
-- name: Vice-Chancellor's PhD Scholarship, CUHK
-  date: 2022
-- name: Distinction Honor awared by UCL
-  date: 2021
-- name: Second Prize (top %5) - National Undergraduate Electronic Design Contest, CN
-  date: 2018
-
-# service:
-# - name: Executive Committee of <a href="https://sites.google.com/view/miccai-2025-colas/home" target="_blank">COLAS 2025 (MICCAI Workshop)</a>
-
-
-# Feel free to replace the footer text if you would like to, but I will greatly appreciate it 
-# if you keep the link to the template so that more people can benefit from it. Thanks!
-
-# footer_text: >-
-#   # Copyright © 2025 <a href="https://chengkunli96.github.io/" target="_blank">Chengkun LI</a>. All Rights Reserved.
+  - name: Outstanding Intern, YInwang
+    date: 2026
+  - name: Vice-Chancellor’s PhD Scholarship, CUHK
+    date: 2022
+  - name: MSc with Distinction, UCL
+    date: 2021
+  - name: Second Prize (top 5%), National Undergraduate Electronic Design Contest, China
+    date: 2018

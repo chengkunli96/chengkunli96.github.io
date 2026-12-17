@@ -1,36 +1,31 @@
 ---
 layout: default
-title : Publications
-navbar_name: Publications
-body_attr: >-
-  data-spy="scroll" data-target="#navbar-year" data-offset="100"
+title: Publications
 ---
-
-<blockquote>
-    All papers that have not been peer-reviewed will not appear here, including preprints. You can access my all of papers at <a href="https://scholar.google.com/citations?user=sY3iWqsAAAAJ&hl=en">🔗Google Scholar</a>.
-</blockquote>
-
-{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
-
-<div class="row">
-    <div class="col-12 col-lg-10">
-        {% for year in pubs_by_year %}
-        {% assign num_papers = year.items | size %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
-        <div class="my-0 p-0 bg-white shadow-sm rounded-sm">
-            {% for item in year.items %}
-                {% include widgets/publication_item.html item=item %}
-            {% endfor %}
-        </div>
-        {% endfor %}
-    </div>
-
-    <div class="col-2 d-none d-lg-block">
-        <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
-            {% for year in pubs_by_year %}
-            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
-            {% endfor %}
-        </div>
-    </div>
-
+{% assign years = site.publications | where_exp: "paper", "paper.under_review != true" | sort: "date" | reverse | group_by: "pub_date" | sort: "name" | reverse %}
+{% assign reviewing = site.publications | where: "under_review", true %}
+<div class="split">
+  <h2>Publications</h2>
+  <a class="more" href="https://scholar.google.com/citations?user={{ site.data.profile.gscholar }}&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
 </div>
+<p class="notes">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+<nav class="years" aria-label="Publication sections">
+  {% for year in years %}<a href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+  {% if reviewing.size > 0 %}<a href="#under-review">Under review</a>{% endif %}
+</nav>
+{% for year in years %}
+  <section id="year-{{ year.name }}">
+    <h2>{{ year.name }}</h2>
+    {% for paper in year.items %}
+      {% include widgets/publication_item.html item=paper %}
+    {% endfor %}
+  </section>
+{% endfor %}
+{% if reviewing.size > 0 %}
+  <section id="under-review">
+    <h2>Under review</h2>
+    {% for paper in reviewing %}
+      {% include widgets/publication_item.html item=paper %}
+    {% endfor %}
+  </section>
+{% endif %}

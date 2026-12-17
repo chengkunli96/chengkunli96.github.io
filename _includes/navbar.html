@@ -1,20 +1,19 @@
-<nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top mb-5 shadow-sm">
-    <div class="container">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ml-auto">
-                {% for item in site.data.navigation.pages %}
-                <li class="nav-item {% if item.name == page.navbar_name %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url }}"{% if item.target %} target="{{ item.target }}"{% endif %}>{{ item.name }}
-                        {% if item.url == page.url %}<span class="sr-only">(current)</span>{% endif %}
-                    </a>
-                </li>
-                {% endfor %}
-            </ul>
-        </div>
+<header class="header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="prompt" aria-label="{{ profile.primary_name }} home" href="{% if page.home %}#top{% else %}index.html{% endif %}"><span>$</span> {{ profile.handle }}<span>:~</span></a>
+    <div id="links" class="links">
+      {% for item in site.data.navigation.pages %}
+        <a href="{% unless page.home %}index.html{% endunless %}#{{ item.name }}"
+          {% if page.home and forloop.first %}aria-current="location"{% elsif page.home != true and item.name == "papers" %}aria-current="page"{% endif %}>{{ item.name }}</a>
+      {% endfor %}
     </div>
-</nav>
+    <a class="cv" href="{{ preview[profile.cv_link] | default: profile.cv_link }}"
+      {% if preview[profile.cv_link] %}download="Chengkun-Li-CV.pdf"{% else %}target="_blank" rel="noopener"{% endif %} aria-label="CV (PDF)">CV <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    <button id="theme" type="button" hidden aria-label="Light theme" aria-pressed="false">
+      <svg class="icon" aria-hidden="true"><use href="#sun"/><use href="#moon"/></svg>
+    </button>
+    <button id="toggle" type="button" hidden aria-expanded="false" aria-controls="links" aria-label="Navigation menu">
+      <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+    </button>
+  </nav>
+</header>

@@ -1,14 +1,17 @@
-{% assign publications = include.publications %}
-<div class="my-3 p-0 bg-white shadow-sm rounded-sm">
-    <h6 class="border-bottom border-gray p-3 mb-0">
-        {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star"></i> Selected Recent Publications{% endif %} 
-        <a href="publications">(view all <i class="fas fa-angle-double-right"></i>)</a>
-    </h6>
-    {% for item in publications limit:include.limit %}
-        {% include widgets/publication_item.html item=item %}    
+<section id="papers">
+  <div class="split">
+    <h2>Selected Publications</h2>
+    <a class="more" href="publications.html">All papers <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <p class="notes">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+  {% assign published_count = 0 %}
+  {% for year in include.years %}
+    {% for paper in year.items %}
+      {% unless paper.under_review %}
+        {% if published_count >= include.limit %}{% continue %}{% endif %}
+        {% assign published_count = published_count | plus: 1 %}
+      {% endunless %}
+      {% include widgets/publication_item.html item=paper %}
     {% endfor %}
-    <h6 class="d-block p-3 mt-0 text-right">
-        <a href="publications">All publications <i class="fas fa-angle-double-right"></i></a>
-    </h6>
-</div>
-
+  {% endfor %}
+</section>

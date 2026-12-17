@@ -2,13 +2,10 @@
 title:          Virtual Reality-Based Infrared Pupillometry (VIP) for Long-COVID
 date:           2025-05-01 00:03:00 +0800
 selected:       false
+published:      false
 pub:            "Ophthalmology"
-# pub_pre:        "Submitted to "
-# pub_post:       'Under review.'
-# pub_last:       ' <span class="badge badge-pill badge-custom badge-secondary">Conference</span><span class="badge badge-pill badge-custom badge-warning">Poster</span>'
-pub_last:       ' <span class="badge badge-pill badge-custom badge-dark">Journal</span>'
 pub_date:       "2025"
-
+preview: assets/images/previews/PupillVR_ophthalmology25.webp
 cover:          assets/images/covers/PupillVR_ophthalmology25.png
 authors:
   - Chen Hui Tang

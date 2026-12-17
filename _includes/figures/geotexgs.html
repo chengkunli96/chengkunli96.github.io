@@ -1,0 +1,31 @@
+<div class="comparison">
+  <div class="compare-key">
+    <span>ClipGS</span>
+    <button type="button" class="playback" aria-label="Play comparison" hidden>
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path class="play" d="M4 2 14 8 4 14Z"/>
+        <path class="pause" d="M3 2h3v12H3zM10 2h3v12h-3z"/>
+      </svg>
+    </button>
+    <span>GeoTexGS</span>
+  </div>
+  <a class="preview" href="{{ paper.preview }}" aria-label="Enlarge comparison of ClipGS and GeoTexGS" draggable="false">
+    {% assign methods = "geotexgs,clipgs" | split: "," %}
+    {% for slice in (1..8) %}
+      <span class="slice">
+        {% for method in methods %}
+          {% assign stem = "assets/images/previews/geotexgs/" | append: method | append: "-" | append: slice %}
+          {% assign view = stem | append: ".jpg" %}
+          {% assign detail = stem | append: "-detail.jpg" %}
+          <img src="{{ site.data.preview[view] | default: view }}" data-detail="{{ site.data.preview[detail] | default: detail }}" alt="" loading="lazy" draggable="false">
+        {% endfor %}
+      </span>
+    {% endfor %}
+    <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+  </a>
+  <div class="compare-tools">
+    <input type="range" min="0" max="100" value="50" aria-label="ClipGS share of each comparison">
+    <label><input type="checkbox"> Details</label>
+  </div>
+  <p class="compare-caption">{{ paper.preview_alt | escape }}</p>
+</div>
